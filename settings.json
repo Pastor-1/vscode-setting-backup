@@ -1,0 +1,34 @@
+{
+  "editor.fontSize": 22,
+  "editor.formatOnPaste": true,
+  "editor.defaultFormatter": "esbenp.prettier-vscode",
+  "[javascript]": {
+    "editor.defaultFormatter": "esbenp.prettier-vscode"
+  },
+  "prettier.singleQuote": true,
+  "prettier.jsxSingleQuote": true,
+  "prettier.semi": false,
+  "prettier.printWidth": 200,
+  "prettier.tabWidth": 2,
+  "prettier.trailingComma": "es5",
+  "editor.formatOnSave": true,
+  "editor.cursorStyle": "line",
+  "liveServer.settings.donotVerifyTags": true,
+  "editor.wordWrap": "on",
+  "highlight-matching-tag.styles": {
+    "opening": {
+      "name": {
+        "underline": "orange",
+        "backgroundColor": "rgba(255, 165, 0, 0.2)",
+        "color": "black"
+      }
+    },
+    "closing": {
+      "name": {
+        "underline": "green",
+        "backgroundColor": "rgba(0, 255, 0, 0.2)",
+        "color": "black"
+      }
+    }
+  }
+}
